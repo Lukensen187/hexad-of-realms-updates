@@ -1,0 +1,21 @@
+{
+  "mails": [
+    {
+      "id": "bienvenida_061",
+      "title": {
+        "es": "¡Llegó el Correo!",
+        "en": "Mail is here!"
+      },
+      "body": {
+        "es": "Gracias por jugar Hexad of Realms. Acá te van a llegar regalos y novedades. Para arrancar, un regalito.",
+        "en": "Thanks for playing Hexad of Realms. Gifts and news will arrive here. Here's a little gift to get you started."
+      },
+      "date": 1796580507,
+      "expires": 1797790107,
+      "rewards": {
+        "gems": 500,
+        "rubies": 30
+      }
+    }
+  ]
+}
