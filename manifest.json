@@ -1,10 +1,10 @@
 {
   "base": "0.6.0",
-  "version": "0.6.1",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.6.1/patch_0.6.1.pck",
-  "size": 1671332,
-  "sha256": "62e900dff232f94db0dae65aa1c445ad2652054563de1b310dd233c4b7e72c18",
+  "version": "0.6.2",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.6.2/patch_0.6.2.pck",
+  "size": 1671876,
+  "sha256": "20306bc7e35a8fb3860a29056b0ba879ec489832dfdb78451b910d0e7ca45876",
   "date": "2026-12-06",
-  "notes": "Cambios de esta versión (6 de diciembre de 2026):\n- Correo nuevo en el menú principal: regalos y mensajes del equipo del juego, con botón para reclamar.\n- Eventos nuevos: logros con premio (ganar un capítulo entero, pisos de la Torre, nivel de cuenta, héroes distintos). Por ejemplo, ganar todo el capítulo 1 da 30 rubíes.\n- Enemigos de Historia, Torre e Instancias un poco más fáciles, y +30% de oro en esas peleas.\n- Slimes de las Instancias con 1000 de vida menos.\n- Héroes más fuertes según su clase: Tanque +55% vida, +110% defensa y +10% ataque. Guerrero +45% vida, +90% defensa y +20% ataque. Monje y Rúnico +45% vida, +75% defensa y +20% ataque. El resto +40% vida, +40% defensa y +15% ataque.\n- Hacha Sangrienta: el daño por vida máxima baja de 60% a 40%.\n- Íconos dibujados para las habilidades de 10 héroes; se mantienen aunque mejores la habilidad en el Árbol.\n- Inventario de héroes: de 70 a 120 lugares.\n- Arreglo: al cargar la partida se perdían las estrellas subidas y el Despertar.\n- Botón para salir del juego en el menú principal.\n- Textos nuevos traducidos a los 7 idiomas.",
+  "notes": "Cambios de esta versión (6 de diciembre de 2026):\n- Eventos: ganar todas las etapas de cada capítulo (1, 2 y 3) da 30 rubíes.\n- Nueva ventana para salir del juego, con el estilo del resto del menú.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578994503967051857"
 }
