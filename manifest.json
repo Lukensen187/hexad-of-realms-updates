@@ -1,10 +1,10 @@
 {
   "base": "0.6.0",
-  "version": "0.6.2",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.6.2/patch_0.6.2.pck",
-  "size": 1671876,
-  "sha256": "20306bc7e35a8fb3860a29056b0ba879ec489832dfdb78451b910d0e7ca45876",
-  "date": "2026-12-06",
-  "notes": "Cambios de esta versión (6 de diciembre de 2026):\n- Eventos: ganar todas las etapas de cada capítulo (1, 2 y 3) da 30 rubíes.\n- Nueva ventana para salir del juego, con el estilo del resto del menú.",
+  "version": "0.6.3",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.6.3/patch_0.6.3.pck",
+  "size": 21557220,
+  "sha256": "a5d3f3642e60b0efcb6f283dc277bb06fa1350fd5d0cbf12380ae1fb1753f22f",
+  "date": "2026-12-07",
+  "notes": "Cambios de esta versión (7 de diciembre de 2026):\n- Capítulo 4: la guarida de los ladrones (25 etapas, niveles 149-197) con la Hermandad de asesinos, el jefe Rey de los Ladrones y un evento de 30 rubíes.\n- Héroes nuevos: Ravena (guerrera, oscuridad, 3★), Rose (maga, oscuridad, 6★, sus skills pueden pegar crítico) y Karlux (maga, oscuridad, 6★, empieza dormida y se despierta con más magia).\n- Rework de sprites a 128 px: Kael, Sylvan, Venoma, Tomo, Malakor, Zephyr, Seraphina, Sindra, Angelo, Draven, Borin, Malvolio, Freya y Luzu, con tarjetas nuevas para varios.\n- Todos los héroes tienen foto en la biografía.\n- Íconos dibujados de skills y pasivas de 12 héroes más.\n- Batalla: barra de héroes abajo con caras, vida, maná y skills (tocar una la reserva) y botón AUTO/MANUAL de skills.\n- Batalla más limpia: barras finas, nombre y vida al pasar el mouse (o con Alt), textos que no se tapan y panel de DAÑO plegable.\n- Fondos nuevos: campamento orco (capítulo 1), mina de las ratas (capítulo 2) y campamento de bandidos (capítulo 4), con formación en triángulo.\n- Formaciones de ataque y defensa en la Arena y en la Guerra de gremios; el gremio enemigo ataca tu defensa 3 veces por día.\n- Héroes: ordenar por rareza o poder y filtrar por clase, raza y elemento.\n- Energía máxima 180, y +6 por cada nivel de cuenta (al subir de nivel también te da esos 6).\n- Balance: la velocidad crece cada vez menos con la Destreza, así los de nivel alto no atacan tan seguido.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578994503967051857"
 }
