@@ -1,10 +1,10 @@
 {
-  "base": "0.7.0",
-  "version": "0.7.0",
+  "base": "0.8.0",
+  "version": "0.8.0",
   "url": "",
   "size": 0,
   "sha256": "",
   "date": "2026-12-09",
-  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- Héroes nuevos: Orla, Xhalom, Fio, Ajah Khali, Lumine y Noir.\n- Lumine es la primera heroína con 3 habilidades.\n- Héroes redibujados: Brunna, Scarlet, Sylvia, Sefir, Luke, Thrain, Thorin, Valeria, Kael, Soren, Luzu, Frostclaw, Zephyr, Velkan, Marin, Elara, Boneguard, Nyx, Freya, Mystikos, Kron, Lirien y Corsair.\n- Música nueva en los capítulos 2 a 5.\n- Voces de Shadow y Luke.\n- Instancias más fáciles al comienzo.\n- Botón Héroes en la pantalla de fin de batalla.\n- Íconos de estado más prolijos en batalla.",
-  "full_url": "https://discord.com/channels/1578991817620332687/1578994503967051857"
+  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- El juego online ahora usa LootLocker: hay que crear la cuenta de nuevo (tu partida de la PC se sube sola a la cuenta nueva).\n- La contraseña ahora pide mínimo 8 letras.\n- Gremios: unirse es al instante si hay lugar.\n- Pantalla de carga nueva y fondo nuevo en el inicio de sesión.\n- Pantalla de derechos después del logo y Términos y Privacidad al abrir el juego por primera vez.\n- Créditos y licencias en Opciones.\n- Íconos dibujados para las habilidades de Fio, Lumine, Ajah Khali, Noir, Xhalom y Orla.\n- Héroes redibujados: Elrohir, Blackbeard, Fenrir (y su forma de lobo), Faelha, Aurelia y Rose.",
+  "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
