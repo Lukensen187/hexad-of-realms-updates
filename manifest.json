@@ -1,10 +1,10 @@
 {
-  "base": "0.6.0",
-  "version": "0.6.4",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.6.4/patch_0.6.4.pck",
-  "size": 40810552,
-  "sha256": "84328a755316fca3eec4d83804d60bb0aa7a022c1f9fe744ab3ffb06ac69a64e",
-  "date": "2026-12-08",
-  "notes": "Cambios de esta versión (8 de diciembre de 2026):\n- Capítulo 5 con los piratas.\n- Orcos nuevos en el capítulo 1 y en la Torre.\n- Aventura más fácil.\n- Eventos de la Torre con gemas en vez de rubíes.\n- Estilos de formación.\n- Elegir el orden de las skills en modo manual.\n- Héroes redibujados: Shadow, Luke, Saori, Krogar, Drakhar, Hela, Gorvak, Aelfric e Ignarok.\n- Fondos nuevos.\n- Estilo nuevo en todas las pantallas.\n- Íconos dibujados de skills para casi todos los héroes.",
+  "base": "0.7.0",
+  "version": "0.7.0",
+  "url": "",
+  "size": 0,
+  "sha256": "",
+  "date": "2026-12-09",
+  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- Héroes nuevos: Orla, Xhalom, Fio, Ajah Khali, Lumine y Noir.\n- Lumine es la primera heroína con 3 habilidades.\n- Héroes redibujados: Brunna, Scarlet, Sylvia, Sefir, Luke, Thrain, Thorin, Valeria, Kael, Soren, Luzu, Frostclaw, Zephyr, Velkan, Marin, Elara, Boneguard, Nyx, Freya, Mystikos, Kron, Lirien y Corsair.\n- Música nueva en los capítulos 2 a 5.\n- Voces de Shadow y Luke.\n- Instancias más fáciles al comienzo.\n- Botón Héroes en la pantalla de fin de batalla.\n- Íconos de estado más prolijos en batalla.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578994503967051857"
 }
