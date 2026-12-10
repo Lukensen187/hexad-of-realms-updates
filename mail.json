@@ -16,6 +16,27 @@
         "gems": 500,
         "rubies": 30
       }
+    },
+    {
+      "id": "correo_20261209_215730",
+      "title": {
+        "es": "¡Un regalo para vos!",
+        "en": "A gift for you!"
+      },
+      "body": {
+        "es": "Gracias por jugar Hexad of Realms. Acá tenés gemas y rubíes para tu nuevo comienzo.",
+        "en": "Thanks for playing Hexad of Realms. Here are some gems and rubies for your fresh start."
+      },
+      "date": 1796864250,
+      "expires": 1799456250,
+      "rewards": {
+        "gems": 6400,
+        "rubies": 500
+      },
+      "to": [
+        "chiche",
+        "64210524"
+      ]
     }
   ]
 }
