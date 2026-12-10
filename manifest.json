@@ -1,10 +1,10 @@
 {
   "base": "0.8.0",
-  "version": "0.8.1",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.8.1/patch_0.8.1.pck",
-  "size": 1124936,
-  "sha256": "c18a7b4dc5db52455cad0727cc845e58997bf5e841cd39f6692e5539937538b6",
+  "version": "0.8.2",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.8.2/patch_0.8.2.pck",
+  "size": 1171880,
+  "sha256": "43ab1c5f1d504d4710acdf8e52e41e3345162f79c6c54d0c21eae5dd7dbb45d8",
   "date": "2026-12-09",
-  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- ¡Nuevo comienzo! Todas las partidas vuelven a cero.\n- Ahora arrancás con Kael, Soren y Aurelia.\n- Kael, Soren y Aurelia son amigos: sus biografías cuentan cómo se conocieron.",
+  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- Velocidad x2 disponible para todos desde el principio.\n- Botón Opciones en la pelea para cambiar el volumen de la música, los efectos y las voces.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
