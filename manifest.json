@@ -1,10 +1,10 @@
 {
   "base": "0.8.0",
-  "version": "0.8.2",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.8.2/patch_0.8.2.pck",
-  "size": 1171880,
-  "sha256": "43ab1c5f1d504d4710acdf8e52e41e3345162f79c6c54d0c21eae5dd7dbb45d8",
+  "version": "0.8.3",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.8.3/patch_0.8.3.pck",
+  "size": 3026688,
+  "sha256": "53e9da1836e49552b1bbfd92eb0731f3d1c2fa476b570b14a5c469dc5adeeefd",
   "date": "2026-12-09",
-  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- Velocidad x2 disponible para todos desde el principio.\n- Botón Opciones en la pelea para cambiar el volumen de la música, los efectos y las voces.",
+  "notes": "Cambios de esta versión (9 de diciembre de 2026):\n- Malvolio redibujado.\n- Jefe del gremio: ahora cuenta todo el daño que le hacés, aunque se cure.\n- Formación: el botón Elemento ya no se sale.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
