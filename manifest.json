@@ -1,10 +1,10 @@
 {
-  "base": "0.8.0",
-  "version": "0.8.4",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.8.4/patch_0.8.4.pck",
-  "size": 19262476,
-  "sha256": "80852fb4ffadbc2c8ceb819aa738f6dac6cf19a78f3cf55808f0784f5882ba39",
-  "date": "2026-12-10",
-  "notes": "Cambios de esta versión (10 de diciembre de 2026):\n- Invocación: cristal 3D que explota en luz antes de mostrar los héroes.\n- Fio y Faelha animadas: respiran, se mueven, atacan y usan sus skills con animación.\n- Saori: efectos nuevos en sus skills y en su pasiva.\n- Vane, Venoma, Sindra, Seraphina, Hela, Tomo, Lyra y Angelo redibujados.\n- Fio más chica en batalla.\n- Torre: los cristales salen de todos los elementos.\n- Aventura: sin el cartel de la etapa al pasar el mouse.",
+  "base": "0.9.0",
+  "version": "0.9.0",
+  "url": "",
+  "size": 0,
+  "sha256": "",
+  "date": "2026-12-11",
+  "notes": "Cambios de esta versión (11 de diciembre de 2026):\n- Menú principal nuevo, con los personajes en la portada.\n- Estilo nuevo en todas las pantallas.\n- Invocación rediseñada.\n- Alquimia: 5 héroes de la misma rareza se transforman en uno de una estrella más.\n- Héroe nuevo: Hervo (bestia, tanque, naturaleza, 4★).\n- Héroe nuevo: Valentín (alquimista, fuego, 6★).\n- Clase nueva: Alquimista.\n- Instancias de Oro y de Experiencia, con barrido rápido de niveles ya ganados.\n- Gremio: tienda con monedas de gremio, ventajas por nivel, administración de miembros y premio extra a los 3 que más le pegan al jefe.\n- Guerra de gremios: historial de las últimas 10 guerras.\n- Jefes: las curaciones y escudos ya no crecen con la vida del gremio.\n- Balance del daño de las habilidades por estrellas.\n- Tamaños de varios héroes corregidos en batalla.\n- El juego pasa a Godot 4.8.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
