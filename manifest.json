@@ -1,10 +1,10 @@
 {
   "base": "0.9.0",
-  "version": "0.9.0",
-  "url": "",
-  "size": 0,
-  "sha256": "",
-  "date": "2026-12-11",
-  "notes": "Cambios de esta versión (11 de diciembre de 2026):\n- Menú principal nuevo, con los personajes en la portada.\n- Estilo nuevo en todas las pantallas.\n- Invocación rediseñada.\n- Alquimia: 5 héroes de la misma rareza se transforman en uno de una estrella más.\n- Héroe nuevo: Hervo (bestia, tanque, naturaleza, 4★).\n- Héroe nuevo: Valentín (alquimista, fuego, 6★).\n- Clase nueva: Alquimista.\n- Instancias de Oro y de Experiencia, con barrido rápido de niveles ya ganados.\n- Gremio: tienda con monedas de gremio, ventajas por nivel, administración de miembros y premio extra a los 3 que más le pegan al jefe.\n- Guerra de gremios: historial de las últimas 10 guerras.\n- Jefes: las curaciones y escudos ya no crecen con la vida del gremio.\n- Balance del daño de las habilidades por estrellas.\n- Tamaños de varios héroes corregidos en batalla.\n- El juego pasa a Godot 4.8.",
+  "version": "0.9.1",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.9.1/patch_0.9.1.pck",
+  "size": 23123936,
+  "sha256": "18b7eab30bda6d6a2a616d0beac95724606f9e3dbfe322837d92411fa1c9508b",
+  "date": "2026-12-16",
+  "notes": "Cambios de esta versión (16 de diciembre de 2026):\n- Estadísticas nuevas: Vida, Ataque físico, Ataque mágico, Defensa, Resistencia, Velocidad, Crítico y Daño crítico.\n- Se sacan los elementos; ahora hay un solo tipo de cristal.\n- Equipos: arma, armadura, guantes, botas, anillo y collar, con 5 rarezas y tipos por clase.\n- Forja para mejorar y desarmar equipos.\n- Instancias nuevas de equipos (una por parte).\n- La Ascensión ahora pide piedras.\n- Aventura con capítulos de 10 etapas y estrellas por etapa (tu progreso se conserva).\n- Árbol de habilidades nuevo (se devuelve el oro del árbol viejo).\n- Pantallas nuevas: Aventura, Formación, Gremio, Arena, Héroes, Login, Tienda, Ficha del héroe, combate, Forja, Inventario y Opciones.\n- Tienda nueva con paquetes, ofertas del día, Pase Mensual y Tickets de Invocación.\n- Héroe nuevo: Hanzo (samurái, 5★).\n- Las Runas Legendarias: Luke, Valentín y Lumine tienen su runa; pasiva nueva de Luke.\n- Biografías con páginas.\n- Códice de enemigos.\n- Kael, Sylvan y Malakor redibujados; Aelfric y Ajah Khali animados.\n- Héroes: bloquear y marcar favoritos.\n- Rey Rata ya no se cura.\n- Guía actualizada.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
