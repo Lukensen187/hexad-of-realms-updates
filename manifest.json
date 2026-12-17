@@ -1,10 +1,10 @@
 {
   "base": "0.9.0",
-  "version": "0.9.1",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.9.1/patch_0.9.1.pck",
-  "size": 23123936,
-  "sha256": "18b7eab30bda6d6a2a616d0beac95724606f9e3dbfe322837d92411fa1c9508b",
-  "date": "2026-12-16",
-  "notes": "Cambios de esta versión (16 de diciembre de 2026):\n- Estadísticas nuevas: Vida, Ataque físico, Ataque mágico, Defensa, Resistencia, Velocidad, Crítico y Daño crítico.\n- Se sacan los elementos; ahora hay un solo tipo de cristal.\n- Equipos: arma, armadura, guantes, botas, anillo y collar, con 5 rarezas y tipos por clase.\n- Forja para mejorar y desarmar equipos.\n- Instancias nuevas de equipos (una por parte).\n- La Ascensión ahora pide piedras.\n- Aventura con capítulos de 10 etapas y estrellas por etapa (tu progreso se conserva).\n- Árbol de habilidades nuevo (se devuelve el oro del árbol viejo).\n- Pantallas nuevas: Aventura, Formación, Gremio, Arena, Héroes, Login, Tienda, Ficha del héroe, combate, Forja, Inventario y Opciones.\n- Tienda nueva con paquetes, ofertas del día, Pase Mensual y Tickets de Invocación.\n- Héroe nuevo: Hanzo (samurái, 5★).\n- Las Runas Legendarias: Luke, Valentín y Lumine tienen su runa; pasiva nueva de Luke.\n- Biografías con páginas.\n- Códice de enemigos.\n- Kael, Sylvan y Malakor redibujados; Aelfric y Ajah Khali animados.\n- Héroes: bloquear y marcar favoritos.\n- Rey Rata ya no se cura.\n- Guía actualizada.",
+  "version": "0.9.2",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.9.2/patch_0.9.2.pck",
+  "size": 36360348,
+  "sha256": "7bf3def2c02b0df05060ba2eb05a876cab423df5b3b47ed860d1cd09782480c3",
+  "date": "2026-12-17",
+  "notes": "Cambios de esta versión (17 de diciembre de 2026):\n- Pantallas nuevas: Instancias, Torre, Misiones, Códice, Guía, Alquimia, Correo, Eventos y Perfil del jugador.\n- Pantallas nuevas de Victoria y Derrota.\n- Invocación: resultado y detalles nuevos (tasas, piedad y contenido del banner).\n- Pausa de la pelea nueva, con Reintentar.\n- Biografía de los héroes como un libro.\n- Ventana nueva para elegir equipo, con comparar.\n- Ventanas de confirmación nuevas en todo el juego.\n- Torre: 35 enemigos nuevos con habilidad propia y mapa de pelea nuevo.\n- Instancias de equipos con jefes y escoltas nuevos.\n- Íconos nuevos de gemas, oro, cristal y EXP.\n- Gremios: hace falta nivel de cuenta 5; el Líder elige Ingreso Libre o con Solicitud.\n- Gremio: pantalla para buscar o crear, solicitudes y editor de estandarte nuevos.\n- Carteles de ayuda más fáciles de leer.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
