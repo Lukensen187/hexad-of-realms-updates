@@ -1,10 +1,10 @@
 {
-  "base": "0.9.0",
-  "version": "0.9.3",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.9.3/patch_0.9.3.pck",
-  "size": 62849596,
-  "sha256": "1ba7492220fef39759a8ad95d82c323ec77610c577f3d9abb57fea16d8dedf90",
-  "date": "2026-12-18",
-  "notes": "Cambios de esta versión (18 de diciembre de 2026):\n- Capítulo 6: La Legión Gris, con enemigos nuevos y el jefe Mariscal Varn.\n- Capítulo 7: Los Picos de Escarcha, con enemigos nuevos y la jefa Reina Glacial.\n- Música nueva para los capítulos 6 y 7, sus jefes, la Torre y las Instancias.\n- Voces al atacar y al caer para los héroes sin voz propia.\n- Las invocaciones ahora se pagan con tickets (160 gemas o 160 rubíes cada uno).\n- Tickets nuevos: Legendario, Instancia, Jefe y Torre.\n- Barra de arriba nueva.\n- Avisos nuevos: subir de nivel, estrellas, héroe nuevo, recompensas y correo.\n- Ventanas nuevas de Desafíos y Avisos.\n- Arena con íconos, banderines y marcos dorados.\n- Resultado de Invocación con la carta entera del héroe.\n- Arreglado un error al tocar Continuar en la pausa.",
+  "base": "0.10.0",
+  "version": "0.10.0",
+  "url": "",
+  "size": 0,
+  "sha256": "",
+  "date": "2026-12-19",
+  "notes": "Cambios de esta versión (19 de diciembre de 2026):\n- Capítulo 8: La Ciudadela del Eclipse, con la jefa final Emperatriz Nerevyn.\n- Historia de los capítulos: charlas antes y después de las etapas importantes.\n- Pase de Batalla: temporadas con premios gratis y Premium.\n- Música nueva para el capítulo 8 y su jefa.\n- Opciones: pestaña Música para escuchar los temas del juego.\n- La Invocación muestra a los héroes más nítidos.\n- Valentín más chico en la pelea.\n- Los enemigos miran hacia tus héroes en el Códice, la Torre y las Instancias.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
