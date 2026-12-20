@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.2",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.2/patch_0.10.2.pck",
-  "size": 25148600,
-  "sha256": "bcc11401251f863ed030771eee418d482422a3e73e03cb44d4d618d6b382cda2",
+  "version": "0.10.3",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.3/patch_0.10.3.pck",
+  "size": 25438444,
+  "sha256": "0b0e08f17b52c20f738c517f6889876e54831ac174ec68d75745a00a4ce0e608",
   "date": "2026-12-19",
-  "notes": "Cambios de esta versión (19 de diciembre de 2026):\n- Aventura: mapa del mundo nuevo para elegir el capítulo.\n- Cada capítulo se ve como un mapa con sus 10 etapas sobre el camino.\n- Tocá una etapa para ver sus datos y pelear.",
+  "notes": "Cambios de esta versión (19 de diciembre de 2026):\n- Invocación normal: ahora pueden salir héroes de 7★ (0,1%).\n- Seguro de 7★ en la invocación normal a las 120 tiradas.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
