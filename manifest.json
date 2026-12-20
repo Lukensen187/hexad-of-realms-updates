@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.3",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.3/patch_0.10.3.pck",
-  "size": 25438444,
-  "sha256": "0b0e08f17b52c20f738c517f6889876e54831ac174ec68d75745a00a4ce0e608",
-  "date": "2026-12-19",
-  "notes": "Cambios de esta versión (19 de diciembre de 2026):\n- Invocación normal: ahora pueden salir héroes de 7★ (0,1%).\n- Seguro de 7★ en la invocación normal a las 120 tiradas.",
+  "version": "0.10.4",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.4/patch_0.10.4.pck",
+  "size": 34222636,
+  "sha256": "143b6ace249b968603f3149c62212799da69bb1876204651c0295ac17e142942",
+  "date": "2026-12-20",
+  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Nuevo modo: Jefe Mundial (en Desafíos), un jefe gigante distinto cada semana.\n- 3 intentos por día; cada ataque da oro, cristales y gemas según el daño.\n- Ranking de daño de la semana con premios por puesto.\n- Jefes: Treant Ancestral, Gólem Glacial y Dragón de Magma, con 4 habilidades cada uno.\n- Los jefes de los capítulos tienen 30% menos de vida.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
