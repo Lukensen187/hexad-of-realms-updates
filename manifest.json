@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.5",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.5/patch_0.10.5.pck",
-  "size": 34444220,
-  "sha256": "80be1cf4385b44fcc75bef3ad976ae4acee059ccd8b13763fce40c8cba78903e",
+  "version": "0.10.6",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.6/patch_0.10.6.pck",
+  "size": 34589684,
+  "sha256": "6b64b343aeb88c405b5e82a3f8dab5bc43c3f58526f2a7b8edeead1ba299f3d7",
   "date": "2026-12-20",
-  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Subir de nivel ya no da estadísticas: los héroes crecen con los puntos de estadística.\n- Botón Automático para repartir los puntos según la clase.\n- Los héroes de la misma estrella tienen el mismo Poder.\n- Subir de nivel cuesta menos oro.\n- La energía máxima sube 18 por cada nivel de cuenta.\n- Botón Héroes en la pantalla de Victoria.\n- Arreglado: los puntos de estadística se perdían al cerrar el juego.",
+  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Barrido en la Aventura: las etapas con 3 estrellas se barren x1, x5 o x10.\n- Repetir solo: la pelea vuelve a empezar sola al ganar.\n- Saltar la pelea en etapas y niveles ya ganados.\n- Subir x10 o al máximo de nivel de una.\n- Marca roja en los héroes que tienen algo para mejorar.\n- Poder recomendado en etapas, Torre e Instancias.\n- La energía dice en cuánto se llena.\n- Cobrar todo en Misiones.\n- Equipos guardados en Formación.\n- Desarmar varios equipos pide confirmación y no toca los mejorados.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
