@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.4",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.4/patch_0.10.4.pck",
-  "size": 34222636,
-  "sha256": "143b6ace249b968603f3149c62212799da69bb1876204651c0295ac17e142942",
+  "version": "0.10.5",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.5/patch_0.10.5.pck",
+  "size": 34444220,
+  "sha256": "80be1cf4385b44fcc75bef3ad976ae4acee059ccd8b13763fce40c8cba78903e",
   "date": "2026-12-20",
-  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Nuevo modo: Jefe Mundial (en Desafíos), un jefe gigante distinto cada semana.\n- 3 intentos por día; cada ataque da oro, cristales y gemas según el daño.\n- Ranking de daño de la semana con premios por puesto.\n- Jefes: Treant Ancestral, Gólem Glacial y Dragón de Magma, con 4 habilidades cada uno.\n- Los jefes de los capítulos tienen 30% menos de vida.",
+  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Subir de nivel ya no da estadísticas: los héroes crecen con los puntos de estadística.\n- Botón Automático para repartir los puntos según la clase.\n- Los héroes de la misma estrella tienen el mismo Poder.\n- Subir de nivel cuesta menos oro.\n- La energía máxima sube 18 por cada nivel de cuenta.\n- Botón Héroes en la pantalla de Victoria.\n- Arreglado: los puntos de estadística se perdían al cerrar el juego.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
