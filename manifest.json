@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.6",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.6/patch_0.10.6.pck",
-  "size": 34589684,
-  "sha256": "6b64b343aeb88c405b5e82a3f8dab5bc43c3f58526f2a7b8edeead1ba299f3d7",
+  "version": "0.10.7",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.7/patch_0.10.7.pck",
+  "size": 44058460,
+  "sha256": "69babf541cc0142c700672c6fe40589062344da8d2ee0a4c411cc3ea12df4f1e",
   "date": "2026-12-20",
-  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Barrido en la Aventura: las etapas con 3 estrellas se barren x1, x5 o x10.\n- Repetir solo: la pelea vuelve a empezar sola al ganar.\n- Saltar la pelea en etapas y niveles ya ganados.\n- Subir x10 o al máximo de nivel de una.\n- Marca roja en los héroes que tienen algo para mejorar.\n- Poder recomendado en etapas, Torre e Instancias.\n- La energía dice en cuánto se llena.\n- Cobrar todo en Misiones.\n- Equipos guardados en Formación.\n- Desarmar varios equipos pide confirmación y no toca los mejorados.",
+  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Alquimia: 1, 2 o 3 cartas por lugar según la rareza, y las copias iguales van juntas.\n- Ilustraciones de los jefes en la historia.\n- Animación de quieto para todos los héroes que faltaban.\n- Carta y biografía nuevas de Ravena.\n- Cobrar todo en Avisos.\n- Resumen de lo ganado con Repetir solo.\n- Equipar a todos en Formación.\n- Puntos automáticos al subir de nivel.\n- Continuar en el mapa de la Aventura.\n- Atajos de teclado en la pelea y en el menú.\n- Los filtros de Héroes, Inventario y Forja se recuerdan.\n- Marcar repetidos de 3★ para vender.\n- Cartel con los estados al pasar el mouse en la pelea.\n- Comparar dos héroes.\n- Invocación sin animación e historial de tiradas.\n- Bloqueo automático de los 6★ y 7★ nuevos.\n- Forja x5 y +10.\n- Copiar una formación a otra.\n- Aviso de energía llena.\n- Novedades al entrar después de un parche.\n- Buscador en el Inventario.\n- Velocidad x3 para todos y x4 desde el nivel 10.\n- Candado en los equipos.\n- Desarmar solo los equipos comunes o raros que caen.\n- Pasar equipos a otro héroe.\n- Barrer varios pisos de la Torre de una.\n- Avisos de ataques al Jefe Mundial y peleas de Arena que quedan.\n- La Ascensión dice qué te falta y dónde conseguirlo.\n- Daño real de las skills en la pelea y el Códice.\n- Deshacer la última venta.\n- Modo liviano en la pelea.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
