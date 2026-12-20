@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.8",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.8/patch_0.10.8.pck",
-  "size": 44520604,
-  "sha256": "cf079dd24275936dc53b5f0cc6a9863e737b4c5475a54cfef5c8bc08ab191a7d",
+  "version": "0.10.9",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.9/patch_0.10.9.pck",
+  "size": 46857396,
+  "sha256": "5032c2ff595650adeaaaa4418245d438812eb3e6d7cb19ba3b5a86fb8fee017b",
   "date": "2026-12-20",
-  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Flecha verde en los equipos que le sirven a tu equipo.\n- Mejorar todos los equipos de un héroe de una.\n- Barrer varias etapas de un capítulo juntas.\n- ¿Qué hago ahora? en el menú.\n- Primeros pasos para los jugadores nuevos.\n- Subir de nivel y ascender a toda la formación.\n- Filtro de héroes para mejorar.\n- Comparar equipos al pasar el mouse.\n- Saltar la pelea en la Arena contra rivales ya vencidos.\n- Registro de la pelea.\n- Repartos de puntos guardados.\n- Comprar varios en la Tienda.\n- Ayuda de cada estadística en la ficha.\n- El juego recuerda el tamaño de la ventana.\n- Se sacó el medidor de daño de la pelea.\n- Tocá un enemigo para que tus héroes le peguen a él.\n- Aviso si entrás con lugares vacíos en el equipo.\n- Árbol automático.\n- 3★ repetidos a Cristales en la Invocación.\n- Otro equipo desde la Derrota.\n- Consejos en la pantalla de carga.\n- Números cortos.\n- Barra de vida del jefe.\n- Historia con Auto y para volver a verla.\n- Marca de héroe nuevo y copias juntas en Héroes.\n- Buscador en el Códice y en la Guía.\n- Antes y después al ascender y subir de estrella.\n- Seguir con la siguiente etapa con Repetir solo.\n- Repetir solo con límite de veces.\n- Silenciar el juego en segundo plano.\n- Capturas con F12.\n- Cofres por estrellas en cada capítulo.\n- Ver el equipo del rival en la Arena y Revancha.\n- Premio diario de 7 días.\n- Historial de premios y estadísticas de la cuenta en el Perfil.\n- El Correo avisa cuándo vence cada regalo.\n- Avisos de equipos y héroes casi llenos.\n- Tienda: casilla Me alcanza.\n- Letra más grande y colores para daltónicos.\n- Ayuda de cada pantalla con F1.\n- Recordatorio de lo que queda al salir.\n- Copia de seguridad de la partida.\n- Chance de equipo en cada etapa y equipos guardados desde el cartel.",
+  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Mapa de cada capítulo con diseño nuevo: barras de arriba y abajo, flechas para cambiar de capítulo y medallones en las etapas.\n- Héroes: más formas de ordenar (nivel, recientes, nombre, clase) e invertir el orden.\n- Mantené apretado para subir varios niveles o repartir puntos seguidos.\n- En la pelea, la recarga de las habilidades se ve en las cartas de los héroes.\n- Karlux con ilustración nueva.\n- Arreglado: las habilidades mejoradas con el Árbol no mostraban su ícono dibujado.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
