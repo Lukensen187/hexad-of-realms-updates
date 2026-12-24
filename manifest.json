@@ -1,10 +1,10 @@
 {
   "base": "0.10.0",
-  "version": "0.10.9",
-  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.9/patch_0.10.9.pck",
-  "size": 46857396,
-  "sha256": "5032c2ff595650adeaaaa4418245d438812eb3e6d7cb19ba3b5a86fb8fee017b",
-  "date": "2026-12-20",
-  "notes": "Cambios de esta versión (20 de diciembre de 2026):\n- Mapa de cada capítulo con diseño nuevo: barras de arriba y abajo, flechas para cambiar de capítulo y medallones en las etapas.\n- Héroes: más formas de ordenar (nivel, recientes, nombre, clase) e invertir el orden.\n- Mantené apretado para subir varios niveles o repartir puntos seguidos.\n- En la pelea, la recarga de las habilidades se ve en las cartas de los héroes.\n- Karlux con ilustración nueva.\n- Arreglado: las habilidades mejoradas con el Árbol no mostraban su ícono dibujado.",
+  "version": "0.10.10",
+  "url": "https://github.com/Lukensen187/hexad-of-realms-updates/releases/download/v0.10.10/patch_0.10.10.pck",
+  "size": 46900180,
+  "sha256": "d0b115ca73c846ef6860661d1e85217f0e5a1a12c023e315d11026ab0b4b7e7f",
+  "date": "2026-12-24",
+  "notes": "Cambios de esta versión (24 de diciembre de 2026):\n- Recompensas por ausencia: mientras no jugás se junta oro, cristales y EXP (hasta 12 horas).\n- Ventana \"Mientras no estabas\" al volver, con lo que quedó pendiente.\n- Lista de deseos en la Invocación: marcá hasta 3 héroes y te avisa cuando sale uno.\n- Juegos de equipo: guardá hasta 3 juegos por héroe y ponelos con un toque.\n- Prioridad de habilidades en automático (usar ya, guardar para el jefe o no usar).\n- La ficha y el Inventario dicen dónde conseguir piedras, cristales y polvo, con botón Ir.\n- La velocidad de la pelea se recuerda en cada modo.\n- Héroes, Inventario y Torre recuerdan dónde estabas.\n- \"No volver a preguntar\" en algunas confirmaciones.\n- Teclas configurables en Opciones → Controles.\n- Soporte para mando.\n- Karlux con la mano de la carta arreglada.",
   "full_url": "https://discord.com/channels/1578991817620332687/1578998326127370362"
 }
